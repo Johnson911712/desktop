@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WONDERLAND STUDIOS | Photography · Cinema · Magic · Artistry</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="nav">
+        <div class="nav-container">
+            <div class="logo">WONDERLAND STUDIOS</div>
+            <ul class="nav-menu">
+                <li><a href="#work">Work</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact" class="cta-button">Contact</a></li>
+            </ul>
+            <div class="menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-background">
+            <div class="gradient-overlay"></div>
+            <div class="particle-container" id="particles"></div>
+        </div>
+        <div class="hero-content">
+            <h1 class="hero-title">
+                <span class="title-line">Where Stories</span>
+                <span class="title-line">Become Magic</span>
+            </h1>
+            <p class="hero-subtitle">Photography · Cinema · Magic · Artistry</p>
+            <div class="hero-cta">
+                <a href="#contact" class="btn btn-primary">Start Your Journey</a>
+                <a href="#work" class="btn btn-secondary">Explore Work</a>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>Scroll</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">What We Do</span>
+                <h2 class="section-title">Our Craft</h2>
+            </div>
+            <div class="services-grid">
+                <div class="service-card" data-service="photography">
+                    <div class="service-icon">
+                        <svg width="60" height="60" viewBox="0 0 60 60" fill="none">
+                            <circle cx="30" cy="30" r="12" stroke="currentColor" stroke-width="2"/>
+                            <rect x="10" y="20" width="40" height="25" rx="3" stroke="currentColor" stroke-width="2"/>
+                            <circle cx="48" cy="15" r="3" fill="currentColor"/>
+                        </svg>
+                    </div>
+                    <h3>Photography</h3>
+                    <p>Capturing moments that transcend time. From editorial to commercial, each frame tells a story worth a thousand words.</p>
+                    <a href="#work" class="service-link">View Portfolio →</a>
+                </div>
+
+                <div class="service-card" data-service="cinema">
+                    <div class="service-icon">
+                        <svg width="60" height="60" viewBox="0 0 60 60" fill="none">
+                            <rect x="12" y="15" width="36" height="30" rx="2" stroke="currentColor" stroke-width="2"/>
+                            <path d="M48 30L55 25V35L48 30Z" fill="currentColor"/>
+                            <circle cx="22" cy="25" r="2" fill="currentColor"/>
+                            <circle cx="30" cy="25" r="2" fill="currentColor"/>
+                            <circle cx="38" cy="25" r="2" fill="currentColor"/>
+                        </svg>
+                    </div>
+                    <h3>Cinema</h3>
+                    <p>Moving images that move hearts. From concept to screen, we craft cinematic experiences that resonate.</p>
+                    <a href="#work" class="service-link">See Showreel →</a>
+                </div>
+
+                <div class="service-card" data-service="magic">
+                    <div class="service-icon">
+                        <svg width="60" height="60" viewBox="0 0 60 60" fill="none">
+                            <path d="M30 10L32 25L40 20L35 28L50 30L35 32L40 40L32 35L30 50L28 35L20 40L25 32L10 30L25 28L20 20L28 25L30 10Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <h3>Magic</h3>
+                    <p>The impossible made possible. Visual effects, creative retouching, and digital artistry that blur reality.</p>
+                    <a href="#work" class="service-link">Discover More →</a>
+                </div>
+
+                <div class="service-card" data-service="artistry">
+                    <div class="service-icon">
+                        <svg width="60" height="60" viewBox="0 0 60 60" fill="none">
+                            <path d="M15 45L20 30L10 25L25 23L30 10L35 23L50 25L40 30L45 45L30 37L15 45Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+                            <circle cx="30" cy="30" r="5" stroke="currentColor" stroke-width="2"/>
+                        </svg>
+                    </div>
+                    <h3>Artistry</h3>
+                    <p>Creative direction and artistic vision that elevates brands. We don't just create content, we craft experiences.</p>
+                    <a href="#work" class="service-link">View Projects →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Work Section -->
+    <section class="work" id="work">
+        <div class="container-fluid">
+            <div class="section-header">
+                <span class="section-tag">Portfolio</span>
+                <h2 class="section-title">Selected Works</h2>
+            </div>
+            <div class="work-gallery">
+                <div class="work-item" data-category="photography">
+                    <div class="work-image">
+                        <div class="placeholder-image photography-bg"></div>
+                    </div>
+                    <div class="work-info">
+                        <span class="work-category">Photography</span>
+                        <h3>Ethereal Portraits</h3>
+                    </div>
+                </div>
+
+                <div class="work-item" data-category="cinema">
+                    <div class="work-image">
+                        <div class="placeholder-image cinema-bg"></div>
+                    </div>
+                    <div class="work-info">
+                        <span class="work-category">Cinema</span>
+                        <h3>Brand Film: Luxe</h3>
+                    </div>
+                </div>
+
+                <div class="work-item" data-category="magic">
+                    <div class="work-image">
+                        <div class="placeholder-image magic-bg"></div>
+                    </div>
+                    <div class="work-info">
+                        <span class="work-category">Visual Magic</span>
+                        <h3>Dreamscape</h3>
+                    </div>
+                </div>
+
+                <div class="work-item" data-category="artistry">
+                    <div class="work-image">
+                        <div class="placeholder-image artistry-bg"></div>
+                    </div>
+                    <div class="work-info">
+                        <span class="work-category">Artistry</span>
+                        <h3>Campaign: Aurora</h3>
+                    </div>
+                </div>
+
+                <div class="work-item" data-category="photography">
+                    <div class="work-image">
+                        <div class="placeholder-image photography-bg-2"></div>
+                    </div>
+                    <div class="work-info">
+                        <span class="work-category">Photography</span>
+                        <h3>Editorial Series</h3>
+                    </div>
+                </div>
+
+                <div class="work-item" data-category="cinema">
+                    <div class="work-image">
+                        <div class="placeholder-image cinema-bg-2"></div>
+                    </div>
+                    <div class="work-info">
+                        <span class="work-category">Cinema</span>
+                        <h3>Short Film: Reverie</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-content">
+                    <span class="section-tag">Our Story</span>
+                    <h2 class="section-title">Welcome to Wonderland</h2>
+                    <p class="about-text">We are a collective of visual storytellers, dreamers, and creators who believe in the power of imagination. At Wonderland Studios, we don't just capture images—we create worlds.</p>
+                    <p class="about-text">Our work spans the spectrum of visual arts, from intimate portraits to grand cinematic productions. Every project is an opportunity to push boundaries, challenge conventions, and discover something extraordinary.</p>
+                    <div class="about-stats">
+                        <div class="stat">
+                            <span class="stat-number">500+</span>
+                            <span class="stat-label">Projects Completed</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">150+</span>
+                            <span class="stat-label">Happy Clients</span>
+                        </div>
+                        <div class="stat">
+                            <span class="stat-number">25+</span>
+                            <span class="stat-label">Awards Won</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-visual">
+                    <div class="visual-card">
+                        <div class="visual-placeholder"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <span class="section-tag">Get In Touch</span>
+                    <h2 class="section-title">Let's Create Magic Together</h2>
+                    <p>Have a project in mind? We'd love to hear about it. Reach out and let's turn your vision into reality.</p>
+
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                <path d="M3 8L10.89 13.26C11.5 13.67 12.5 13.67 13.11 13.26L21 8M5 19H19C20.1046 19 21 18.1046 21 17V7C21 5.89543 20.1046 5 19 5H5C3.89543 5 3 5.89543 3 7V17C3 18.1046 3.89543 19 5 19Z" stroke="currentColor" stroke-width="2"/>
+                            </svg>
+                            <span>hello@wonderlandstudios.com</span>
+                        </div>
+                        <div class="contact-item">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                <path d="M3 5C3 3.89543 3.89543 3 5 3H8.27924C8.70967 3 9.09181 3.27543 9.22792 3.68377L10.7257 8.17721C10.8831 8.64932 10.6694 9.16531 10.2243 9.38787L7.96701 10.5165C9.06925 12.9612 11.0388 14.9308 13.4835 16.033L14.6121 13.7757C14.8347 13.3306 15.3507 13.1169 15.8228 13.2743L20.3162 14.7721C20.7246 14.9082 21 15.2903 21 15.7208V19C21 20.1046 20.1046 21 19 21H18C9.71573 21 3 14.2843 3 6V5Z" stroke="currentColor" stroke-width="2"/>
+                            </svg>
+                            <span>+1 (555) 123-4567</span>
+                        </div>
+                        <div class="contact-item">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                <path d="M17.657 16.657L13.414 20.9C12.2327 22.0814 10.2988 22.0818 9.11706 20.9006L4.87775 16.6619C2.1019 13.8862 2.1019 9.28835 4.87775 6.51252L6.51244 4.87783C9.28829 2.10198 13.8862 2.10198 16.6621 4.87783L20.9 9.1157C22.0813 10.297 22.0813 12.2311 20.9 13.4124L16.657 17.6553C16.6569 17.6553 16.657 17.6553 16.657 16.657Z" stroke="currentColor" stroke-width="2"/>
+                                <circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="2"/>
+                            </svg>
+                            <span>Los Angeles, CA</span>
+                        </div>
+                    </div>
+
+                    <div class="social-links">
+                        <a href="#" aria-label="Instagram">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                <rect x="2" y="2" width="20" height="20" rx="5" stroke="currentColor" stroke-width="2"/>
+                                <circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="2"/>
+                                <circle cx="18" cy="6" r="1" fill="currentColor"/>
+                            </svg>
+                        </a>
+                        <a href="#" aria-label="Vimeo">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                <path d="M22 7.42C21.91 9.74 20.22 13.02 17.03 17.26C13.72 21.68 10.93 23.89 8.68 23.89C7.21 23.89 5.96 22.48 4.96 19.66L2.32 10.42C1.32 7.6 0.28 6.19 -0.8 6.19C-1.08 6.19 -2.03 6.7 -3.67 7.71L-5 6.04C-3.24 4.46 -1.52 2.88 0.2 1.3C2.44 -0.59 4.08 -1.59 5.12 -1.71C7.32 -1.95 8.72 -0.41 9.32 2.99C9.96 6.63 10.4 8.75 10.64 9.35C11.28 11.75 11.96 12.95 12.68 12.95C13.24 12.95 14.08 11.99 15.2 10.07C16.32 8.15 16.92 6.67 17 5.63C17.16 3.99 16.48 3.17 14.96 3.17C14.28 3.17 13.56 3.33 12.8 3.65C14.52 -1.71 17.68 0.73 22 7.42Z" transform="translate(2 1)" fill="currentColor"/>
+                            </svg>
+                        </a>
+                        <a href="#" aria-label="Behance">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                <path d="M6.5 4C4.01 4 2 6.01 2 8.5C2 10.99 4.01 13 6.5 13H10V20H14C17.31 20 20 17.31 20 14C20 10.69 17.31 8 14 8H10C8.34 8 7 6.66 7 5C7 4.45 7.45 4 8 4H15V8H10V4H6.5Z" fill="currentColor"/>
+                                <path d="M15 5H20V6H15V5Z" fill="currentColor"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" id="subject" name="subject" placeholder="Subject">
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" name="message" rows="5" placeholder="Tell us about your project" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h3>WONDERLAND STUDIOS</h3>
+                    <p>Where creativity meets imagination</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>Services</h4>
+                        <ul>
+                            <li><a href="#services">Photography</a></li>
+                            <li><a href="#services">Cinema</a></li>
+                            <li><a href="#services">Magic</a></li>
+                            <li><a href="#services">Artistry</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Company</h4>
+                        <ul>
+                            <li><a href="#about">About</a></li>
+                            <li><a href="#work">Work</a></li>
+                            <li><a href="#contact">Contact</a></li>
+                            <li><a href="#">Careers</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Wonderland Studios. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
