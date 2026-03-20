@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Wonderland Studios - Professional Photography, Cinema, Magic & Artistry">
+    <title>WONDERLAND STUDIOS | Photography · Cinema · Magic · Artistry</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800;900&family=Raleway:wght@100;200;300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Animated Background -->
+    <div class="background-animation">
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+        <div class="particle"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <h1>WONDERLAND<span class="studio-text">STUDIOS</span></h1>
+            </div>
+            <div class="nav-menu" id="navMenu">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#services" class="nav-link">Services</a>
+                <a href="#portfolio" class="nav-link">Portfolio</a>
+                <a href="#about" class="nav-link">About</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h2 class="hero-subtitle">WHERE REALITY MEETS IMAGINATION</h2>
+                <h1 class="hero-title">WONDERLAND<br><span class="gradient-text">STUDIOS</span></h1>
+                <p class="hero-tagline">PHOTOGRAPHY · CINEMA · MAGIC · ARTISTRY</p>
+                <div class="hero-buttons">
+                    <a href="#portfolio" class="btn btn-primary">Explore Our Work</a>
+                    <a href="#contact" class="btn btn-secondary">Get in Touch</a>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+            <p>Scroll to discover</p>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">What We Do</span>
+                <h2 class="section-title">Our Craft</h2>
+                <p class="section-description">We blend traditional mastery with innovative vision to create experiences that transcend the ordinary</p>
+            </div>
+            
+            <div class="services-grid">
+                <div class="service-card" data-service="photography">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"></path>
+                            <circle cx="12" cy="13" r="4"></circle>
+                        </svg>
+                    </div>
+                    <h3>Photography</h3>
+                    <p>Capturing moments frozen in time with artistic precision. From editorial to commercial, we craft visual stories that resonate.</p>
+                    <ul class="service-list">
+                        <li>Editorial Photography</li>
+                        <li>Commercial & Product</li>
+                        <li>Fashion & Portrait</li>
+                        <li>Architectural & Landscape</li>
+                    </ul>
+                </div>
+
+                <div class="service-card" data-service="cinema">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polygon points="23 7 16 12 23 17 23 7"></polygon>
+                            <rect x="1" y="5" width="15" height="14" rx="2" ry="2"></rect>
+                        </svg>
+                    </div>
+                    <h3>Cinema</h3>
+                    <p>Bringing narratives to life through cinematic excellence. We produce films that move, inspire, and leave lasting impressions.</p>
+                    <ul class="service-list">
+                        <li>Brand Films & Commercials</li>
+                        <li>Documentary Production</li>
+                        <li>Music Videos</li>
+                        <li>Short Films & Features</li>
+                    </ul>
+                </div>
+
+                <div class="service-card" data-service="magic">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+                        </svg>
+                    </div>
+                    <h3>Magic</h3>
+                    <p>Transforming the impossible into reality through visual effects and post-production wizardry that defies expectations.</p>
+                    <ul class="service-list">
+                        <li>VFX & Motion Graphics</li>
+                        <li>Color Grading & Correction</li>
+                        <li>3D Animation</li>
+                        <li>Compositing & CGI</li>
+                    </ul>
+                </div>
+
+                <div class="service-card" data-service="artistry">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 19l7 3-2-7-5-5"></path>
+                            <path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"></path>
+                            <path d="M2 2l7.586 7.586"></path>
+                            <circle cx="11" cy="11" r="2"></circle>
+                        </svg>
+                    </div>
+                    <h3>Artistry</h3>
+                    <p>Elevating brands through creative direction, design, and artistic vision that sets trends and defines aesthetics.</p>
+                    <ul class="service-list">
+                        <li>Creative Direction</li>
+                        <li>Brand Identity & Design</li>
+                        <li>Art Installation</li>
+                        <li>Concept Development</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section id="portfolio" class="portfolio">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Our Work</span>
+                <h2 class="section-title">Featured Projects</h2>
+                <p class="section-description">A glimpse into the worlds we've created</p>
+            </div>
+
+            <div class="portfolio-filters">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="photography">Photography</button>
+                <button class="filter-btn" data-filter="cinema">Cinema</button>
+                <button class="filter-btn" data-filter="magic">Magic</button>
+                <button class="filter-btn" data-filter="artistry">Artistry</button>
+            </div>
+
+            <div class="portfolio-grid">
+                <div class="portfolio-item" data-category="photography cinema">
+                    <div class="portfolio-image">
+                        <div class="placeholder-image gradient-1"></div>
+                    </div>
+                    <div class="portfolio-overlay">
+                        <h3>Ethereal Dreams</h3>
+                        <p>Fashion Campaign</p>
+                        <span class="portfolio-category">Photography · Cinema</span>
+                    </div>
+                </div>
+
+                <div class="portfolio-item" data-category="cinema magic">
+                    <div class="portfolio-image">
+                        <div class="placeholder-image gradient-2"></div>
+                    </div>
+                    <div class="portfolio-overlay">
+                        <h3>Beyond Reality</h3>
+                        <p>Brand Film</p>
+                        <span class="portfolio-category">Cinema · VFX</span>
+                    </div>
+                </div>
+
+                <div class="portfolio-item" data-category="artistry photography">
+                    <div class="portfolio-image">
+                        <div class="placeholder-image gradient-3"></div>
+                    </div>
+                    <div class="portfolio-overlay">
+                        <h3>Urban Mythology</h3>
+                        <p>Art Series</p>
+                        <span class="portfolio-category">Artistry · Photography</span>
+                    </div>
+                </div>
+
+                <div class="portfolio-item" data-category="magic artistry">
+                    <div class="portfolio-image">
+                        <div class="placeholder-image gradient-4"></div>
+                    </div>
+                    <div class="portfolio-overlay">
+                        <h3>Digital Renaissance</h3>
+                        <p>Motion Graphics</p>
+                        <span class="portfolio-category">VFX · Design</span>
+                    </div>
+                </div>
+
+                <div class="portfolio-item" data-category="photography">
+                    <div class="portfolio-image">
+                        <div class="placeholder-image gradient-5"></div>
+                    </div>
+                    <div class="portfolio-overlay">
+                        <h3>Luminous Portraits</h3>
+                        <p>Editorial Series</p>
+                        <span class="portfolio-category">Photography</span>
+                    </div>
+                </div>
+
+                <div class="portfolio-item" data-category="cinema">
+                    <div class="portfolio-image">
+                        <div class="placeholder-image gradient-6"></div>
+                    </div>
+                    <div class="portfolio-overlay">
+                        <h3>Midnight Stories</h3>
+                        <p>Short Film</p>
+                        <span class="portfolio-category">Cinema</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-content">
+                    <span class="section-subtitle">About Us</span>
+                    <h2 class="section-title">Creating Visual Wonderlands</h2>
+                    <p class="about-text">
+                        At Wonderland Studios, we believe in the power of visual storytelling to transform perceptions and create unforgettable experiences. Founded by a collective of award-winning photographers, filmmakers, and digital artists, we've built a reputation for pushing creative boundaries while maintaining unwavering professionalism.
+                    </p>
+                    <p class="about-text">
+                        Our approach combines technical mastery with artistic innovation, ensuring every project—whether it's a commercial campaign, an art installation, or a cinematic production—is executed with precision and passion.
+                    </p>
+                    <div class="about-stats">
+                        <div class="stat">
+                            <h3>500+</h3>
+                            <p>Projects Completed</p>
+                        </div>
+                        <div class="stat">
+                            <h3>150+</h3>
+                            <p>Happy Clients</p>
+                        </div>
+                        <div class="stat">
+                            <h3>25+</h3>
+                            <p>Awards Won</p>
+                        </div>
+                        <div class="stat">
+                            <h3>10+</h3>
+                            <p>Years Experience</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="about-visual">
+                    <div class="visual-box">
+                        <div class="floating-element element-1"></div>
+                        <div class="floating-element element-2"></div>
+                        <div class="floating-element element-3"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Testimonials</span>
+                <h2 class="section-title">What Our Clients Say</h2>
+            </div>
+            <div class="testimonials-slider">
+                <div class="testimonial-card">
+                    <div class="quote-icon">"</div>
+                    <p class="testimonial-text">Wonderland Studios transformed our brand vision into a cinematic masterpiece. Their attention to detail and creative approach exceeded all expectations.</p>
+                    <div class="testimonial-author">
+                        <h4>Sarah Mitchell</h4>
+                        <p>Creative Director, Luxe Fashion</p>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="quote-icon">"</div>
+                    <p class="testimonial-text">Working with this team was an absolute dream. They brought magic to every frame and delivered a campaign that truly resonates with our audience.</p>
+                    <div class="testimonial-author">
+                        <h4>Marcus Chen</h4>
+                        <p>CEO, Horizon Tech</p>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="quote-icon">"</div>
+                    <p class="testimonial-text">The artistry and professionalism displayed by Wonderland Studios is unmatched. They don't just meet expectations—they redefine them.</p>
+                    <div class="testimonial-author">
+                        <h4>Isabella Romano</h4>
+                        <p>Founder, Arte Gallery</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <span class="section-subtitle">Get in Touch</span>
+                    <h2 class="section-title">Let's Create Something Extraordinary</h2>
+                    <p class="contact-text">
+                        Ready to bring your vision to life? Whether you have a clear concept or just the beginning of an idea, we're here to help transform it into reality.
+                    </p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                <circle cx="12" cy="10" r="3"></circle>
+                            </svg>
+                            <div>
+                                <h4>Location</h4>
+                                <p>123 Creative Lane, Art District<br>New York, NY 10001</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                                <polyline points="22,6 12,13 2,6"></polyline>
+                            </svg>
+                            <div>
+                                <h4>Email</h4>
+                                <p>hello@wonderlandstudios.com<br>info@wonderlandstudios.com</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                            </svg>
+                            <div>
+                                <h4>Phone</h4>
+                                <p>+1 (555) 123-4567<br>Mon-Fri, 9am-6pm EST</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <a href="#" aria-label="Instagram">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                            </svg>
+                        </a>
+                        <a href="#" aria-label="Vimeo">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M23 7.39a58.93 58.93 0 0 1-1.5 5.83c-3.36 8.74-9.48 14.78-11.28 14.78-1.8 0-3.33-4.69-4.53-9.39-.45-1.74-.9-3.48-1.35-5.22-.51-1.92-1.05-2.88-1.62-2.88-.12 0-.57.27-1.34.8L0 9.81c.84-.74 1.67-1.48 2.49-2.22 1.12-.97 1.96-1.48 2.52-1.53 1.32-.13 2.13.78 2.43 2.73.32 2.1.54 3.41.66 3.92.36 1.64.75 2.46 1.17 2.46.33 0 .82-.52 1.47-1.56.65-1.04 1-1.83 1.05-2.37.1-1.11-.32-1.67-1.26-1.67-.45 0-.91.1-1.38.31.92-3 2.67-4.46 5.25-4.38 1.91.05 2.81 1.3 2.7 3.75z"></path>
+                            </svg>
+                        </a>
+                        <a href="#" aria-label="Behance">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M22 7h-7v-2h7v2zm1.726 10c-.442 1.297-2.029 3-5.101 3-3.074 0-5.564-1.729-5.564-5.675 0-3.91 2.325-5.92 5.466-5.92 3.082 0 4.964 1.782 5.375 4.426.078.506.109 1.188.095 2.14h-8.027c.13 3.211 3.483 3.312 4.588 2.029h3.168zm-7.686-4h4.965c-.105-1.547-1.136-2.219-2.477-2.219-1.466 0-2.277.768-2.488 2.219zm-9.574 6.988h-6.466v-14.967h6.953c5.476.081 5.58 5.444 2.72 6.906 3.461 1.26 3.577 8.061-3.207 8.061zm-3.466-8.988h3.584c2.508 0 2.906-3-.312-3h-3.272v3zm3.391 3h-3.391v3.016h3.341c3.055 0 2.868-3.016.05-3.016z"></path>
+                            </svg>
+                        </a>
+                        <a href="#" aria-label="LinkedIn">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"></path>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="contact-form-wrapper">
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" placeholder=" " required>
+                            <label for="name">Your Name</label>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" placeholder=" " required>
+                            <label for="email">Email Address</label>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" id="subject" name="subject" placeholder=" " required>
+                            <label for="subject">Subject</label>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" name="message" rows="5" placeholder=" " required></textarea>
+                            <label for="message">Your Message</label>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <h2>WONDERLAND<span>STUDIOS</span></h2>
+                    <p>Where imagination becomes reality</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>Services</h4>
+                        <ul>
+                            <li><a href="#services">Photography</a></li>
+                            <li><a href="#services">Cinema</a></li>
+                            <li><a href="#services">Magic</a></li>
+                            <li><a href="#services">Artistry</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Company</h4>
+                        <ul>
+                            <li><a href="#about">About Us</a></li>
+                            <li><a href="#portfolio">Portfolio</a></li>
+                            <li><a href="#contact">Contact</a></li>
+                            <li><a href="#">Careers</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Legal</h4>
+                        <ul>
+                            <li><a href="#">Privacy Policy</a></li>
+                            <li><a href="#">Terms of Service</a></li>
+                            <li><a href="#">Cookie Policy</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Wonderland Studios. All rights reserved.</p>
+                <p>Crafted with passion and precision.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
