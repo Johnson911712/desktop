@@ -1,0 +1,9 @@
+{
+  "appId": "com.aidconnects.app",
+  "appName": "AidConnects",
+  "webDir": "www",
+  "server": {
+    "url": "https://aidconnects.online",
+    "cleartext": false
+  }
+}
